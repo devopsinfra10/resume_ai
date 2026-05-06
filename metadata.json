@@ -1,0 +1,6 @@
+{
+  "name": "ResumAI-Agent",
+  "description": "High-end AI-powered resume rewriter and ATS optimizer with real-time PDF preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Resume Generation", "PDF Export"]
+}
